@@ -1,0 +1,40 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "df4193ae-d8a3-44e4-8293-89acd4d813d4",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1780691087772"
+        }
+      },
+      "favorite": {
+        "name": "first_class"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      }
+    },
+    {
+      "id": "f309334a-baac-4291-a8c2-5de1a4dcf008",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1780573919742"
+        }
+      },
+      "favorite": {
+        "name": "aptech2"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      }
+    }
+  ]
+}
